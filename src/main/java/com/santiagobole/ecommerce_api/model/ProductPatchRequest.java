@@ -12,7 +12,7 @@ public class ProductPatchRequest {
         private Integer stock;
 
 
-        //getters y setters
+        //getters y setters of the values to be
         public String getName() {
             return name;
         }
